@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GYGY-WENT Czwak Łukasz – Montaż Wentylacji</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #1f6fb2;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    header p {
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #1f6fb2;
+    }
+
+    .contact {
+      background: #f1f1f1;
+      text-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9em;
+    }
+
+    a {
+      color: #1f6fb2;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>GYGY-WENT Czwak Łukasz</h1>
+    <p>Profesjonalny montaż wentylacji</p>
+  </header>
+
+  <section>
+    <h2>O firmie</h2>
+    <p>
+      GYGY-WENT Czwak Łukasz to firma specjalizująca się w montażu oraz modernizacji
+      systemów wentylacyjnych. Oferujemy solidne wykonanie, terminowość oraz
+      indywidualne podejście do każdego klienta.
+    </p>
+  </section>
+
+  <section>
+    <h2>Nasze usługi</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Montaż wentylacji</h3>
+        <p>Montaż systemów wentylacyjnych w domach, mieszkaniach i obiektach użytkowych.</p>
+      </div>
+
+      <div class="card">
+        <h3>Wentylacja mechaniczna</h3>
+        <p>Instalacja nowoczesnych systemów wentylacji mechanicznej z odzyskiem ciepła.</p>
+      </div>
+
+      <div class="card">
+        <h3>Serwis i modernizacja</h3>
+        <p>Przeglądy, naprawy oraz modernizacja istniejących instalacji wentylacyjnych.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Kontakt</h2>
+    <p>
+      <strong>Telefon:</strong>
+      <a href="tel:+48727706">+48 727 706</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 GYGY-WENT Czwak Łukasz. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+
+</body>
+</html>
